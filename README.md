@@ -44,9 +44,9 @@
 ---
 
 ### 📌 Featured Projects
-*(دوای دروستکردنی پڕۆژەکانت، لێرەدا لینک و ناوی باشترین ٣ پڕۆژەت دابنێ)*
-- **[project-name-1](https://github.com/YOUR_USERNAME/project-name-1)** — Short one-line description of what it does and what math/tech it uses.
-- **[project-name-2](https://github.com/YOUR_USERNAME/project-name-2)** — Short one-line description.
+
+- **[My Personal Website](https://tolla-er.netlify.app)** — Short one-line description of what it does and what math/tech it uses.
+- **[Shopping Website](https://tollaservices.netlify.app)** — Short one-line description.
 
 ---
 
